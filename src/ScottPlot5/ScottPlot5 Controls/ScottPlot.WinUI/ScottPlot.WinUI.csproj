@@ -64,14 +64,14 @@
     <ItemGroup Condition="$(TargetFramework.Contains('windows'))">
         <PackageReference Include="Microsoft.Windows.SDK.BuildTools" Version="10.0.22621.756" />
         <PackageReference Include="Microsoft.WindowsAppSDK" Version="1.5.240802000" />
-        <PackageReference Include="SkiaSharp.Views.WinUI" Version="3.119.0" />
+        <PackageReference Include="SkiaSharp.Views.WinUI" Version="4.153.1" />
         <FrameworkReference Update="Microsoft.Windows.SDK.NET.Ref" RuntimeFrameworkVersion="10.0.22000.27" />
         <FrameworkReference Update="Microsoft.Windows.SDK.NET.Ref" TargetingPackVersion="10.0.22000.27" />
     </ItemGroup>
 
     <ItemGroup Condition="!$(TargetFramework.Contains('windows'))">
         <PackageReference Include="Uno.WinUI" Version="6.2.58" />
-        <PackageReference Include="SkiaSharp.Views.Uno.WinUI" Version="3.119.0" />
+        <PackageReference Include="SkiaSharp.Views.Uno.WinUI" Version="4.153.1" />
     </ItemGroup>
 
 </Project>
